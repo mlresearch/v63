@@ -33,6 +33,7 @@ lastpage: 349
 page: 334-349
 order: 334
 cycles: false
+bibtex_author: Kumaraswamy, Suresh Kirthi and Sastry, PS and Ramakrishnan, Kalpathi
 author:
 - given: Suresh Kirthi
   family: Kumaraswamy

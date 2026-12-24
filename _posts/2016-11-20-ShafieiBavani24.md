@@ -26,6 +26,7 @@ lastpage: 429
 page: 414-429
 order: 414
 cycles: false
+bibtex_author: ShafieiBavani, Elaheh and Ebrahimi, Mohammad and Wong, Raymond K. and Chen, Fang
 author:
 - given: Elaheh
   family: ShafieiBavani
