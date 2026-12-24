@@ -15,6 +15,7 @@ abstract: 'Multi Sentence Compression (MSC) is of great value to many real world
   dataset made of clusters of English newswire sentences. The observed improvements
   on informativity and grammaticality of the generated compressions show an up to
   44% error reduction over state-of-the-art MSC systems.'
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: ShafieiBavani24

@@ -22,6 +22,7 @@ abstract: Convolutional neural networks (CNNs) are seen to be extremely effectiv
   a fixed pre-trained net, as a whole, for initialization. This paper is a first step
   in the direction of creating and characterizing a Universal BWF for efficient learning
   of CNNs.
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: kumaraswamy29
